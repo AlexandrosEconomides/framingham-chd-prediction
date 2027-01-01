@@ -1,0 +1,26 @@
+# Source-only working copy. Review individual outputs before allowing them.
+*
+!*/
+!*.py
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/pyproject.toml
+!/uv.lock
+!/[Dd]ata/README.md
+!/docs/*.md
+
+# Exclude local environments and generated directories, including Python files.
+.*/
+__pycache__/
+venv/
+env/
+build/
+dist/
+artifacts/
+results/
+Internal Validation/
+External Validation/
+[Dd]ata/raw/
+[Dd]ata/processed/
